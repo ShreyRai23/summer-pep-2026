@@ -1,0 +1,12 @@
+2D matrix representation
+Inplace state mutation and backtracking 
+Sliding vs fixed move generation: 
+    Type A: sliding pieces
+    Type b: fixed and jumping pieces
+Pseudo legal vs legal filtering
+Heuristic statistic board evaluation
+Depth first min-max search tree
+Alpha beta pruning
+Move ordering heuristics
+Zobrist hashing(bitwise fingerprinting)
+Transposition tables
